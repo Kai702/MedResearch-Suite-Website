@@ -273,6 +273,7 @@
   .np-opt-name .arrow{font-size:.8em; color:var(--teal-lite); margin-left:4px}
   .np-opt-meta{font-size:.72rem; color:var(--muted); letter-spacing:.03em}
   @media(max-width:480px){ .np-opt{flex-direction:column; gap:2px} }
+  .np-opt-name .store-ic{width:16px; height:16px; margin-right:7px; vertical-align:-2px; color:var(--mint)}
   .np-row .np-name{font-family:'Poppins',sans-serif; font-weight:800; font-size:clamp(1.05rem,.95rem + .5vw,1.3rem);
     line-height:1.2; letter-spacing:-.005em; display:flex; align-items:baseline; gap:10px; color:var(--ink)}
   .np-row:not(.pending):hover .np-name{background:linear-gradient(100deg,#bfeee6 0%,#ffffff 48%,#7fe0c8 52%,#ffffff 56%,#bfeee6 100%);
@@ -599,9 +600,13 @@
       <div class="np-item">
         <button type="button" class="np-row np-toggle" aria-expanded="false" aria-controls="dlWindows">
           <span class="np-name">Windows <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
-          <span class="np-meta">Windows 10 &amp; 11: installer or portable</span>
+          <span class="np-meta">Windows 10 &amp; 11: Microsoft Store, installer or portable</span>
         </button>
         <div class="np-menu" id="dlWindows" hidden>
+          <a class="np-opt" href="https://apps.microsoft.com/detail/9N37F97BV956">
+            <span class="np-opt-name"><svg class="store-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7V5.5a3 3 0 0 1 6 0V7"/><rect x="3.5" y="7" width="17" height="14" rx="2.5"/><g fill="currentColor" stroke="none"><rect x="8" y="10.5" width="3.6" height="3.6" rx=".4"/><rect x="12.4" y="10.5" width="3.6" height="3.6" rx=".4"/><rect x="8" y="14.9" width="3.6" height="3.6" rx=".4"/><rect x="12.4" y="14.9" width="3.6" height="3.6" rx=".4"/></g></svg>Microsoft Store <span class="arrow">&rarr;</span></span>
+            <span class="np-opt-meta">signed by Microsoft</span>
+          </a>
           <a class="np-opt js-win-download" href="https://github.com/Kai702/MedResearch-Suite-Website/releases/latest/download/MedResearch-Suite.exe">
             <span class="np-opt-name">Installer <span class="arrow">&rarr;</span></span>
             <span class="np-opt-meta">installs like any program, with a Start menu entry</span>
@@ -1168,9 +1173,12 @@
       downloadable templates so the column layout is unambiguous, and the importer maps your columns for you.</p></div></details>
 
     <details class="acc"><summary>Which operating systems are supported?</summary><div class="acc-body">
-      <p>Windows 10 and 11, as a 251 MB installer or a 312 MB portable build, and macOS 14 (Sonoma) or newer on
-      Macs with Apple silicon, as a 264 MB disk image. The Mac version is notarized by Apple, so macOS opens it
-      after the usual confirmation for an app downloaded from the internet. Macs with Intel processors are not
+      <p>Windows 10 and 11, from the Microsoft Store, as a 251 MB installer or as a 312 MB portable build, and macOS 14
+      (Sonoma) or newer on Macs with Apple silicon, as a 264 MB disk image. The Microsoft Store copy is signed by
+      Microsoft, so Windows installs it without a warning, and the Store keeps it up to date; the installer and the
+      portable build suit computers where the Store is turned off, as it is on some hospital computers. The Mac
+      version is notarized by Apple, so macOS opens it after the usual confirmation for an app downloaded from the
+      internet. Macs with Intel processors are not
       supported. On Linux, with an Intel or AMD processor, there is a 242 MB .deb package for Ubuntu 22.04 or newer
       and Debian 12 or newer, which installs with a double click, and a 300 MB AppImage for other distributions. The
       AppImage needs the FUSE 2 library (libfuse2), which Ubuntu 22.04 and newer do not install by default, so on
@@ -1263,6 +1271,7 @@
     <h3 id="dlnTitle">One Thing To Expect</h3>
     <p>MedResearch Suite is independent software, published without the paid commercial certificate Windows checks for automatically. Because of that, <strong>Windows SmartScreen may show a "Windows Protected Your PC" warning</strong> the first time you run it.</p>
     <p>This is expected for new, independently published software, and is not a sign of a virus. If you see it, click <strong>More Info</strong>, then <strong>Run Anyway</strong> to continue.</p>
+    <p>The copy in the <a href="https://apps.microsoft.com/detail/9N37F97BV956">Microsoft Store</a> is signed by Microsoft and installs without this warning.</p>
     <div class="dln-actions">
       <button type="button" class="dln-btn" id="dlnCancel">Cancel</button>
       <a href="#" class="dln-btn primary" id="dlnContinue">Continue Download</a>
